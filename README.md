@@ -17,3 +17,20 @@ VyOS version:
 - Image: VyOS rolling release
 - Reason: LTS builds are subscription-only
 - Version is pinned and not updated to ensure reproducibility
+
+VLAN
+Name
+Subnet
+Purpose
+10
+MGMT
+10.10.10.0/24
+management
+20
+SERVERS
+10.20.20.0/24
+infra services
+30
+CLIENTS
+10.30.30.0/24
+user access
